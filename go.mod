@@ -1,4 +1,4 @@
-module github.com/charles-haynes/strsim
+module github.com/cehbz/strsim
 
 go 1.13
 

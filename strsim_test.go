@@ -27,7 +27,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/charles-haynes/strsim"
+	"github.com/cehbz/strsim"
 )
 
 var (
